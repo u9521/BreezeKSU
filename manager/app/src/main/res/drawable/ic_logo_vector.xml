@@ -2,8 +2,8 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="500"
-    android:viewportHeight="500">
+    android:viewportHeight="500"
+    android:viewportWidth="500">
     <group
         android:name="splash_content"
         android:pivotX="250"
@@ -24,9 +24,9 @@
                     android:name="outline_a_horizontal"
                     android:fillColor="@android:color/transparent"
                     android:pathData="M60,60 H440"
-                    android:strokeWidth="20"
                     android:strokeColor="@color/ic_launcher_foreground"
                     android:strokeLineCap="square"
+                    android:strokeWidth="20"
                     android:trimPathEnd="1" />
             </group>
             <group>
@@ -35,9 +35,9 @@
                     android:name="outline_a_vertical"
                     android:fillColor="@android:color/transparent"
                     android:pathData="M440,60 V440"
-                    android:strokeWidth="20"
                     android:strokeColor="@color/ic_launcher_foreground"
                     android:strokeLineCap="square"
+                    android:strokeWidth="20"
                     android:trimPathEnd="1" />
             </group>
             <group>
@@ -46,9 +46,9 @@
                     android:name="outline_b_horizontal"
                     android:fillColor="@android:color/transparent"
                     android:pathData="M440,440 H60"
-                    android:strokeWidth="20"
                     android:strokeColor="@color/ic_launcher_foreground"
                     android:strokeLineCap="square"
+                    android:strokeWidth="20"
                     android:trimPathEnd="1" />
             </group>
             <group>
@@ -57,9 +57,9 @@
                     android:name="outline_b_vertical"
                     android:fillColor="@android:color/transparent"
                     android:pathData="M60,440 V60"
-                    android:strokeWidth="20"
                     android:strokeColor="@color/ic_launcher_foreground"
                     android:strokeLineCap="square"
+                    android:strokeWidth="20"
                     android:trimPathEnd="1" />
             </group>
             <group

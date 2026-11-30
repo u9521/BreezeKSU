@@ -69,7 +69,9 @@ object KsuPm {
             put("versionName", pkg.versionName ?: "")
             put("versionCode", PackageInfoCompat.getLongVersionCode(pkg))
             put("appLabel", appInfo.label)
-            put("isSystem", app?.let { (it.flags and ApplicationInfo.FLAG_SYSTEM) != 0 } ?: JSONObject.NULL)
+            put(
+                "isSystem",
+                app?.let { (it.flags and ApplicationInfo.FLAG_SYSTEM) != 0 } ?: JSONObject.NULL)
             put("uid", app?.uid ?: JSONObject.NULL)
             put("userId", app?.let { it.uid / 100000 } ?: JSONObject.NULL)
         }
